@@ -1,0 +1,19 @@
+{
+  "name": "La F\u00e8e Noir",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to La F\u00e8e Noir. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13142956787",
+  "address": "2650 Locust Street, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#f318c9",
+    "accent": "#28f372"
+  },
+  "recommended_domain": "lafeenoir.us",
+  "template": "bold"
+}
